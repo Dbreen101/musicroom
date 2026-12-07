@@ -1,0 +1,10 @@
+{
+  "id": "shelves",
+  "name": "Shelves",
+  "version": "1.0.0",
+  "author": "The Music Room",
+  "description": "Every record for sale, on shelves you choose.",
+  "entry": "main.js",
+  "style": "style.css",
+  "wants": ["catalogue"]
+}

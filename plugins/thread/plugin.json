@@ -1,0 +1,10 @@
+{
+  "id": "thread",
+  "name": "Thread",
+  "version": "1.0.0",
+  "author": "The Music Room",
+  "description": "Follow a thread out from one record.",
+  "entry": "main.js",
+  "style": "style.css",
+  "wants": ["catalogue"]
+}
